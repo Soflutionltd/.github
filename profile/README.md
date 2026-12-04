@@ -9,7 +9,7 @@
 We design, build and run software products, from the SaaS that teams use every day
 to the native engines underneath: fast code, modern stacks, one discipline across all of it.
 
-[soflution.com](https://soflution.com) · [X](https://x.com/soflution) · [contact@soflution.com](mailto:contact@soflution.com)
+[soflution.com](https://soflution.com) · [X](https://x.com/Soflutionltd) · [contact@soflution.com](mailto:contact@soflution.com)
 
 </div>
 

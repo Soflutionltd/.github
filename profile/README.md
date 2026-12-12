@@ -15,15 +15,17 @@ to the native engines underneath: fast code, modern stacks, one discipline acros
 
 ---
 
-## Featured projects
+## Featured Open Source Projects
+
+McpHub is open source. LocalVault, Courly and MemoryPilot publish their source code under restricted licenses. DicteeLocale offers downloads only.
 
 | Project | What you can do |
 |---|---|
-| **[MemoryPilot](https://github.com/Soflutionltd/MemoryPilot)** | Give coding agents a local memory. Find a past conversation or recover the reasoning behind a decision, even when you only remember a few details. |
-| **[McpHub](https://github.com/Soflutionltd/McpHub)** | Connect Claude, Cursor and VS Code to one set of MCP servers. Choose which tools each app can use and review what ran. |
-| **[DicteeLocale](https://github.com/Soflutionltd/DicteeLocale)** | Dictate directly into any text field on Mac or Windows. Speech recognition runs offline after the first model download. |
 | **[LocalVault](https://github.com/Soflutionltd/localvault)** | Save passwords, passkeys and verification codes in an encrypted vault on your computer. Fill logins in your browser without a cloud account. |
+| **[DicteeLocale](https://github.com/Soflutionltd/DicteeLocale)** | Dictate directly into any text field on Mac or Windows. Speech recognition runs offline after the first model download. |
 | **[Courly](https://github.com/Soflutionltd/courly)** | Manage mail, calendars and contacts in one Mac app, including Microsoft 365 and Outlook.com accounts. |
+| **[McpHub](https://github.com/Soflutionltd/McpHub)** | Connect Claude, Cursor and VS Code to one set of MCP servers. Choose which tools each app can use and review what ran. |
+| **[MemoryPilot](https://github.com/Soflutionltd/MemoryPilot)** | Give coding agents a local memory. Find a past conversation or recover the reasoning behind a decision, even when you only remember a few details. |
 
 ## Who we are
 
@@ -87,6 +89,6 @@ Built for Claude Code, Cursor, VS Code and any client that speaks the
 
 ### Made with ❤️ by [Soflution](https://soflution.com/)
 
-[Soflution on GitHub](https://github.com/Soflutionltd) &nbsp; · &nbsp; [@Soflutionltd on X](https://x.com/Soflutionltd) &nbsp; · &nbsp; [Website](https://soflution.com/) &nbsp; · &nbsp; [Back to featured projects](#featured-projects)
+[Soflution on GitHub](https://github.com/Soflutionltd) &nbsp; · &nbsp; [@Soflutionltd on X](https://x.com/Soflutionltd) &nbsp; · &nbsp; [Website](https://soflution.com/) &nbsp; · &nbsp; [Back to featured projects](#featured-open-source-projects)
 
 </div>

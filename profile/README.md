@@ -15,6 +15,16 @@ to the native engines underneath: fast code, modern stacks, one discipline acros
 
 ---
 
+## Featured projects
+
+| Project | What you can do |
+|---|---|
+| **[MemoryPilot](https://github.com/Soflutionltd/MemoryPilot)** | Give coding agents a local memory. Find a past conversation or recover the reasoning behind a decision, even when you only remember a few details. |
+| **[McpHub](https://github.com/Soflutionltd/McpHub)** | Connect Claude, Cursor and VS Code to one set of MCP servers. Choose which tools each app can use and review what ran. |
+| **[DicteeLocale](https://github.com/Soflutionltd/DicteeLocale)** | Dictate directly into any text field on Mac or Windows. Speech recognition runs offline after the first model download. |
+| **[LocalVault](https://github.com/Soflutionltd/localvault)** | Save passwords, passkeys and verification codes in an encrypted vault on your computer. Fill logins in your browser without a cloud account. |
+| **[Courly](https://github.com/Soflutionltd/courly)** | Manage mail, calendars and contacts in one Mac app, including Microsoft 365 and Outlook.com accounts. |
+
 ## Who we are
 
 Soflution is a software house that builds its own products and operates them end to end:
@@ -50,20 +60,18 @@ the same standard of speed and finish.
 | Project | What it does |
 |---|---|
 | [Slate](https://github.com/Soflutionltd/Slate) | PDF reader and editor for macOS: Rust, Tauri and PDFium (AGPL-3.0) |
-| [Courly](https://github.com/Soflutionltd/courly) | Mail, calendar and contacts for macOS, on its own Rust protocol engine ([bifrost](https://github.com/Soflutionltd/bifrost)) |
+| [bifrost](https://github.com/Soflutionltd/bifrost) | The Rust protocol engine behind Courly |
 | [Glintmotion](https://github.com/Soflutionltd/glintmotion) | AI motion design studio for macOS, with a render engine tuned for Apple Silicon |
 | [LightFrame](https://github.com/Soflutionltd/LightFrame) | Open CMS and page builder that runs on your own Cloudflare account |
 | [Interdesk](https://github.com/Soflutionltd/interdesk-releases) | Remote desktop, running on our own servers |
 
-### Open source tools for AI agents
+### More tools for AI agents
 
 Built for Claude Code, Cursor, VS Code and any client that speaks the
-[Model Context Protocol](https://modelcontextprotocol.io). Single binaries, local, no telemetry.
+[Model Context Protocol](https://modelcontextprotocol.io).
 
 | Project | What it does | Stack |
 |---|---|---|
-| [McpHub](https://github.com/Soflutionltd/McpHub) | Secure MCP gateway: every server behind 3 tools, started once for all your apps, sandboxed, secrets in the Keychain, tool pinning, audit log | Rust |
-| [MemoryPilot](https://github.com/Soflutionltd/MemoryPilot) | Long-term memory for coding agents: hybrid search, temporal knowledge graph, one SQLite file | Rust |
 | [Rocketwright](https://github.com/Soflutionltd/rocketwright) | Drive a real Chromium live, record a task once and replay it without an LLM | TypeScript |
 | [BrandCheck](https://github.com/Soflutionltd/BrandCheck) | First look at whether a name is taken: domains, social networks, app stores, npm, GitHub | TypeScript |
 
@@ -71,4 +79,14 @@ Built for Claude Code, Cursor, VS Code and any client that speaks the
 
 **Rust** · **TypeScript** · **SvelteKit** · **Flutter** · **Tauri** · **Cloudflare Workers** · **PostgreSQL**
 
-Issues and pull requests are welcome on every public repository.
+---
+
+<div align="center">
+
+<a href="https://soflution.com/"><img src="https://avatars.githubusercontent.com/Soflutionltd?s=200" width="54" alt="Soflution"></a>
+
+### Made with ❤️ by [Soflution](https://soflution.com/)
+
+[Soflution on GitHub](https://github.com/Soflutionltd) &nbsp; · &nbsp; [@Soflutionltd on X](https://x.com/Soflutionltd) &nbsp; · &nbsp; [Website](https://soflution.com/) &nbsp; · &nbsp; [Back to featured projects](#featured-projects)
+
+</div>
